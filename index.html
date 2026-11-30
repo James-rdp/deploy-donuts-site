@@ -392,7 +392,7 @@
           <h2 id="contact-title">Start a project: tell us what you’re building.</h2>
           <p>Tell us about your project. We reply within one business day.</p>
           <p>Retainers run $800–$2,500/mo, quoted after the free audit.</p>
-          <a class="contact-email" href="mailto:info@deployanddonuts.com">info@deployanddonuts.com</a>
+          <a class="contact-email" href="#" data-email data-email-text>Email us</a>
           <div class="contact-donut" aria-hidden="true"></div>
         </div>
         <form class="contact-form" id="contact-form" novalidate>
@@ -519,5 +519,6 @@
       });
     }());
   </script>
+  <script>(function(){var a='info'+'@'+'deployanddonuts.com';document.querySelectorAll('a[data-email]').forEach(function(el){el.href='mailto:'+a;if(el.hasAttribute('data-email-text')){el.textContent=a;}});})();</script>
 </body>
 </html>
