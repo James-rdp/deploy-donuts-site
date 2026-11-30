@@ -306,7 +306,7 @@
           <div class="index">06 / Claim your audit</div>
           <h2 id="form-title">Tell us where to look.</h2>
           <p>Fill in the form and we will review your profile by hand. Findings land in your inbox within 3 business days, with an invite to a 15-minute call.</p>
-          <p>Prefer email? Write to <a href="mailto:info@deployanddonuts.com">info@deployanddonuts.com</a> with the subject “Free GBP audit”.</p>
+          <p>Prefer email? Write to <a href="#" data-email data-email-text>us</a> with the subject “Free GBP audit”.</p>
         </div>
         <form class="contact-form" id="audit-form-el" novalidate>
           <div class="form-row">
@@ -457,5 +457,6 @@
       });
     }());
   </script>
+  <script>(function(){var a='info'+'@'+'deployanddonuts.com';document.querySelectorAll('a[data-email]').forEach(function(el){el.href='mailto:'+a;if(el.hasAttribute('data-email-text')){el.textContent=a;}});})();</script>
 </body>
 </html>
