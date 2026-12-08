@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- deployanddonuts.com — complete inventory, 7 Dec 2026.
-       13 live pages in the repo (verified via GitHub tree + Phase 2 + Phase 3 + Day 5 + Day 6 + Week 2 cost + redesign pages).
+  <!-- deployanddonuts.com — complete inventory, 8 Dec 2026.
+       14 live pages in the repo (verified via GitHub tree + Phase 2 + Phase 3 + Day 5 + Day 6 + Week 2 cost + redesign + home services pages).
        All URLs are the canonical versions: apex domain, no www,
        trailing slash on subpages. Lastmod = last site deploy. -->
   <url>
@@ -79,6 +79,12 @@
   <url>
     <loc>https://deployanddonuts.com/website-redesign/</loc>
     <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://deployanddonuts.com/website-design-for-home-services/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
