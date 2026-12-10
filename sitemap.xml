@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- deployanddonuts.com — complete inventory, 9 Dec 2026.
-       19 live pages in the repo (verified via GitHub tree + Phase 2 + Phase 3 + Day 5 + Day 6 + Week 2 cost + redesign + home services + vet + salon + google-ads + med spa + dentists pages).
+  <!-- deployanddonuts.com — complete inventory, 10 Dec 2026.
+       20 live pages in the repo (verified via GitHub tree + Phase 2 + Phase 3 + Day 5 + Day 6 + Week 2 cost + redesign + home services + vet + salon + google-ads + med spa + dentists + med spas pages).
        All URLs are the canonical versions: apex domain, no www,
        trailing slash on subpages. Lastmod = last site deploy. -->
   <url>
@@ -115,6 +115,12 @@
   <url>
     <loc>https://deployanddonuts.com/local-seo-for-dentists/</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://deployanddonuts.com/local-seo-for-med-spas/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
